@@ -1,7 +1,7 @@
 namespace vision_contours;
 
 import std;
-import .internal.core;
+import .internal.vision_contours_core;
 
 struct ContourStats {
     ok:        bool = false,
@@ -31,7 +31,7 @@ fn trace_shapes(mask: const i64[:], w: i64, h: i64) -> ContourStats {
                 area += 1;
                 if c < min_x { min_x = c; }
                 if c > max_x { max_x = c; }
-                if core::is_boundary(mask, w, h, r, c) { perim += 1; }
+                if vision_contours_core::is_boundary(mask, w, h, r, c) { perim += 1; }
             }
         }
     }
