@@ -1,6 +1,6 @@
 # k-vision-contours
 
-K1790 · 轮廓追踪 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1790 · 轮廓追踪 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 二值掩码轮廓像素追踪器，识别 4-邻域边界前景点并计算面积、轮廓周长像素数与紧凑包围盒。
 
@@ -11,7 +11,7 @@ K1790 · 轮廓追踪 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vision_contours;`：
 
 ```sh
-k add kense-labs/k-vision-contours --version "^0.1.0"
+k add kense-labs/k-vision-contours --version "^0.1.1"
 k lock
 k audit
 ```
