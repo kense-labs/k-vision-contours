@@ -12,12 +12,12 @@ struct ContourStats {
     max_x:     i64  = 0,
 }
 
-fn contours_diagnostic(rc: i64) -> const u8[:] {
+inline fn contours_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid binary mask dimensions (1..64 pixels)";
 }
 
-fn trace_shapes(mask: const i64[:], w: i64, h: i64) -> ContourStats {
+inline fn trace_shapes(mask: const i64[:], w: i64, h: i64) -> ContourStats {
     if w < 1 || h < 1 || w * h > 64 || mask.len != w * h {
         return ContourStats { ok: false, rc: 1, .. };
     }
